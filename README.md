@@ -124,15 +124,7 @@ https://www.zapfolio.in/rajn-chalk
   <li>CompTIA A+ & Network+</li>
 </ul>
 
----
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rajnandgaonkar&show_icons=true&theme=dracula&hide_border=true" height="150" />
-  <br>
-  <img src="https://github-profile-trophy.vercel.app/?username=rajnandgaonkar&theme=dracula&no-frame=true&margin-w=8" height="120" />
-</p>
 
 ---
 
