@@ -18,13 +18,27 @@ AWS Cloud & DevOps Engineer ☁️ | Infrastructure Automation | Kubernetes | CI
 
 ## 👨‍💻 Professional Summary
 
-Cloud & DevOps Engineer with **3+ years of experience** designing, deploying, and operating 
-**production-grade AWS infrastructure**. Strong expertise in **multi-region AWS environments**, 
-**Infrastructure as Code**, **container orchestration**, **CI/CD automation**, and **observability**.  
-Proven track record of improving deployment reliability, reducing cloud costs, and strengthening 
-security using **DevOps & DevSecOps best practices**.
 
----
+<p>
+Cloud & DevOps Engineer with <b>6+ years of IT experience</b>, including 
+<b>3+ years specializing in cloud-native and DevOps engineering</b>. 
+Backed by a strong foundation in Computer Science and certifications such as 
+<b>AWS Solutions Architect – Associate</b> and 
+<b>Microsoft Azure Fundamentals</b>, I specialize in designing 
+<b>scalable, secure, and automated cloud infrastructure</b>.
+</p>
+
+<p>
+At <b>Zensar Technologies</b>, I have hands-on experience delivering 
+<b>end-to-end cloud migration and modernization initiatives</b>, 
+transforming legacy workloads into 
+<b>Kubernetes-based microservices</b>. I have optimized 
+<b>CI/CD pipelines</b> using 
+<b>Terraform, Jenkins, and GitHub Actions</b>, improving system reliability, 
+enhancing observability, and achieving approximately 
+<b>20% cloud cost reduction</b> through automation and performance tuning.
+</p>
+
 
 ## 🧠 Core Expertise
 
