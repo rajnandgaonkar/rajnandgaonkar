@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Raj Nandgaonkar</h1>
 
 <h3 align="center">
-AWS Cloud & DevOps Engineer ☁️ | Infrastructure Automation | Kubernetes | CI/CD | Observability
+Cloud & DevOps Engineer | Site Reliability Engineer (SRE) | AWS Solutions Architect Associate Certified | Kubernetes | Terraform | CI/CD | Blogger | Open to Work
 </h3>
 
 <p align="center">
